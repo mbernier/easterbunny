@@ -15,7 +15,7 @@ body {
   position: absolute; left: 0; top: 0;
 }
 .content {
-  margin: 32pt 36pt 32pt 36pt;
+  margin: 30pt 36pt 30pt 36pt;
   display: flex;
   flex-direction: column;
   width: 648pt;
@@ -59,12 +59,12 @@ h2 {
   height: 36pt;
   border-radius: 8pt;
 }
-.swatch.s1 { background: #F8A4C8; }
+.swatch.s1 { background: #f8a4c8; }
 .swatch.s2 { background: #FDE68A; }
-.swatch.s3 { background: #A8D5A2; }
-.swatch.s4 { background: #7C3AED; }
-.swatch.s5 { background: #1F2937; }
-.swatch.s6 { background: #C4B5FD; }
+.swatch.s3 { background: #a4f8d4; }
+.swatch.s4 { background: #7c5cbf; }
+.swatch.s5 { background: #1a1225; }
+.swatch.s6 { background: #c8a4f8; }
 .motion-table {
   display: flex;
   flex-direction: column;
@@ -99,33 +99,34 @@ h2 {
         <div class="swatch s5"></div>
         <div class="swatch s6"></div>
       </div>
-      <p>3-layer token system: semantic (theme-aware), brand (consistent), and mascot-specific accent colors.</p>
-      <p>Light mode: soft pastels, springtime. Dark mode: deep plum, muted jewel tones.</p>
+      <p>3-layer token system: semantic (theme-aware), brand (--egg-pink, --bunny-purple, --egg-gold), and mascot accent colors.</p>
+      <p>Light: pastel bg (#fdf6f0). Dark: deep purple (#1a1225).</p>
+      <p>Swipe colors: --swipe-like (#4ecdc4), --swipe-nope (#ff6b6b), --swipe-super (gold).</p>
     </div>
     <div class="section">
       <h3>Typography</h3>
       <p><b>Headings:</b> Nunito -- playful rounded sans-serif</p>
       <p><b>Body:</b> Inter -- clean, readable on cards</p>
       <p><b>Egg Messages:</b> Caveat -- hand-drawn script</p>
-      <p>4px base grid, 8px rhythm. Card radius: 16px. Tab bar: 64px.</p>
+      <p>4px base grid, 8px rhythm. Card radius: 16px. Egg shape: custom border-radius (50% 50% 50% 50% / 60% 60% 40% 40%).</p>
     </div>
   </div>
   <div class="row">
     <div class="section">
       <h3>Motion Tokens</h3>
       <div class="motion-table">
-        <div class="motion-row"><p>Card Swipe: 300ms ease-out</p></div>
-        <div class="motion-row"><p>Card Enter: 400ms spring physics</p></div>
-        <div class="motion-row"><p>Egg Crack: 600ms ease-in-out, 3 stages</p></div>
-        <div class="motion-row"><p>Match Reveal: 800ms spring celebration</p></div>
-        <div class="motion-row"><p>Theme Transition: 300ms ease</p></div>
+        <div class="motion-row"><p>Card Swipe: react-spring physics (tension: 200, friction: 20)</p></div>
+        <div class="motion-row"><p>Egg Crack: 400ms shake + 300ms scale-down</p></div>
+        <div class="motion-row"><p>Match Popup: Framer Motion spring animation</p></div>
+        <div class="motion-row"><p>Confetti: 25 particles, random rotation, 3s duration</p></div>
+        <div class="motion-row"><p>Egg Carton Wobble: CSS animation on new matches</p></div>
       </div>
     </div>
     <div class="section">
       <h3>Styling Approach</h3>
-      <p>CSS Modules + CSS Custom Properties for scoped, theme-aware styling with zero runtime cost.</p>
-      <p>No Tailwind -- native CSS variables power the light/dark theme toggle system directly.</p>
-      <p>Mobile-first responsive, max-width 640px app shell.</p>
+      <p>CSS Custom Properties for theme-aware tokens. Design system is a 1,000-line CSS file with full component styles.</p>
+      <p>No CSS Modules in current build -- global design-system.css with scoped class names.</p>
+      <p>Mobile-first responsive, max-width 640px app shell. Theme toggle: Light / Dark (system auto-detected).</p>
     </div>
   </div>
 </div>

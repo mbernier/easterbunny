@@ -15,50 +15,50 @@ body {
   position: absolute; left: 0; top: 0;
 }
 .content {
-  margin: 32pt 36pt 32pt 36pt;
+  margin: 24pt 30pt 24pt 30pt;
   display: flex;
   flex-direction: column;
-  width: 648pt;
+  width: 660pt;
 }
 h1 {
   color: #065F46;
-  font-size: 26pt;
-  margin: 0 0 14pt 0;
+  font-size: 22pt;
+  margin: 0 0 10pt 0;
 }
 .grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 10pt;
+  gap: 6pt;
 }
 .tech-card {
-  width: 200pt;
+  width: 212pt;
   background: #ECFDF5;
-  border-radius: 8pt;
-  padding: 12pt 14pt;
-  border-left: 4pt solid #10B981;
+  border-radius: 6pt;
+  padding: 6pt 10pt;
+  border-left: 3pt solid #10B981;
+}
+.tech-card.unused {
+  border-left-color: #D1D5DB;
+  background: #F9FAFB;
 }
 .tech-card h3 {
   color: #065F46;
-  font-size: 12pt;
-  margin: 0 0 2pt 0;
+  font-size: 10pt;
+  margin: 0 0 1pt 0;
 }
 .tech-card h4 {
   color: #10B981;
-  font-size: 10pt;
-  margin: 0 0 4pt 0;
+  font-size: 9pt;
+  margin: 0 0 2pt 0;
+}
+.tech-card.unused h4 {
+  color: #9CA3AF;
 }
 .tech-card p {
   color: #374151;
-  font-size: 9pt;
+  font-size: 8pt;
   margin: 0;
-  line-height: 1.4;
-}
-.footer-note {
-  margin: 12pt 0 0 0;
-}
-.footer-note p {
-  color: #6B7280;
-  font-size: 11pt;
+  line-height: 1.3;
 }
 </style>
 </head>
@@ -69,48 +69,48 @@ h1 {
   <div class="grid">
     <div class="tech-card">
       <h3>Build Tool</h3>
-      <h4>Vite</h4>
-      <p>Instant HMR, zero-config, blazing fast dev server</p>
+      <h4>Vite 8</h4>
+      <p>Instant HMR, zero-config, fast dev server</p>
     </div>
     <div class="tech-card">
       <h3>Framework</h3>
-      <h4>React 18 + TypeScript</h4>
-      <p>Largest gesture/animation library ecosystem for swipe UX</p>
+      <h4>React 19 + TypeScript 5.9</h4>
+      <p>Latest React with strict TypeScript types</p>
     </div>
     <div class="tech-card">
       <h3>Styling</h3>
-      <h4>CSS Modules + Custom Props</h4>
-      <p>Scoped styles, native theming, zero runtime cost</p>
+      <h4>CSS Custom Properties</h4>
+      <p>1,000-line design system, theme-aware tokens</p>
     </div>
     <div class="tech-card">
       <h3>Gestures</h3>
       <h4>react-spring + use-gesture</h4>
-      <p>Smooth physics-based swipe animations</p>
+      <p>Physics-based swipe card animations</p>
     </div>
     <div class="tech-card">
       <h3>State</h3>
-      <h4>Zustand</h4>
-      <p>Minimal boilerplate store for swipes, matches, convos</p>
+      <h4>Zustand 5</h4>
+      <p>Minimal store: swipes, matches, conversations</p>
     </div>
     <div class="tech-card">
       <h3>Animations</h3>
-      <h4>Framer Motion</h4>
-      <p>Egg crack, card flip, match reveal transitions</p>
+      <h4>Framer Motion 12</h4>
+      <p>Match popup, onboarding, confetti effects</p>
     </div>
     <div class="tech-card">
-      <h3>Routing</h3>
-      <h4>React Router v6</h4>
-      <p>Tab navigation, modal routes for overlays</p>
+      <h3>Icons</h3>
+      <h4>Emoji-Based</h4>
+      <p>Native emoji for tabs, avatars, and UI elements</p>
     </div>
     <div class="tech-card">
       <h3>Data</h3>
-      <h4>Static JSON Files</h4>
-      <p>No backend. All mascot content is hand-crafted.</p>
+      <h4>Static TS/JSON Files</h4>
+      <p>No backend. Hand-crafted mascot content.</p>
     </div>
-    <div class="tech-card">
-      <h3>Deploy</h3>
-      <h4>Vercel / Netlify</h4>
-      <p>One-click deploy from git repository</p>
+    <div class="tech-card unused">
+      <h3>Installed, Unused</h3>
+      <h4>react-router-dom, lucide-react</h4>
+      <p>Installed but not imported in current build</p>
     </div>
   </div>
 </div>

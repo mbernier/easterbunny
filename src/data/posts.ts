@@ -1,4 +1,4 @@
-import { NeighborhoodPost } from '../types';
+import type { NeighborhoodPost } from '../types';
 
 export const posts: NeighborhoodPost[] = [
   {

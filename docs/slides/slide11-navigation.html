@@ -36,8 +36,8 @@ h1 {
 }
 p {
   color: #BFDBFE;
-  font-size: 13pt;
-  line-height: 1.6;
+  font-size: 12pt;
+  line-height: 1.5;
   margin: 0 0 10pt 0;
 }
 .tab-bar {
@@ -45,20 +45,20 @@ p {
   gap: 4pt;
   background: rgba(255,255,255,0.15);
   border-radius: 10pt;
-  padding: 10pt 8pt;
+  padding: 10pt 6pt;
 }
 .tab {
   flex: 1;
   background: rgba(255,255,255,0.12);
   border-radius: 6pt;
-  padding: 8pt 4pt;
+  padding: 8pt 2pt;
   text-align: center;
 }
 .tab.active {
   background: rgba(255,255,255,0.35);
 }
 .tab p {
-  font-size: 9pt;
+  font-size: 8pt;
   color: #FFFFFF;
   margin: 0;
   text-align: center;
@@ -99,31 +99,33 @@ p {
 <div class="container">
   <div class="text-col">
     <h1>Navigation & Screens</h1>
-    <p>Five-tab bottom navigation bar provides access to all core features. React Router v6 handles tab navigation and modal routes.</p>
-    <p><b>Splash Screen:</b> Animated cracking egg revealing the logo. Brand moment and data loader.</p>
-    <p><b>Onboarding:</b> 3 swipeable panels teaching the joke premise before entering the main app shell.</p>
-    <p>Each tab has its own screen stack. Match Detail, Chat, and Post Detail are sub-screens within their respective tabs.</p>
+    <p>Five-tab bottom navigation using simple React state (no router). Header shows "NestDoor" branding with a theme toggle.</p>
+    <p><b>Onboarding:</b> 3 Framer Motion slide panels teaching the premise. Persisted via localStorage so it only shows once.</p>
+    <p><b>Tab state:</b> activeTab drives conditional rendering. No React Router -- react-router-dom is installed but unused.</p>
+    <p>EggCarton tab links to Messages when a match is selected. Match popup navigates to Messages on "Crack One Open" CTA.</p>
+    <p><b>Empty states:</b> Custom messages when no cards remain ("You've judged everyone") and no conversations yet ("The Carton is empty").</p>
   </div>
   <div class="nav-col">
     <div class="tab-bar">
-      <div class="tab active"><p>Swipe</p></div>
-      <div class="tab"><p>Matches</p></div>
+      <div class="tab active"><p>Forage</p></div>
+      <div class="tab"><p>Carton</p></div>
       <div class="tab"><p>Messages</p></div>
-      <div class="tab"><p>Hood</p></div>
-      <div class="tab"><p>Profile</p></div>
+      <div class="tab"><p>The Yard</p></div>
+      <div class="tab"><p>My Hutch</p></div>
     </div>
     <div class="modal-list">
       <h3>Modal Overlays</h3>
-      <p>Match popup (celebration)</p>
-      <p>Egg crack animation</p>
-      <p>Profile detail (card flip)</p>
-      <p>Compose egg</p>
+      <p>Match popup (Framer Motion spring)</p>
+      <p>EggConfetti (25 particle burst)</p>
+      <p>Onboarding (3 panels, localStorage)</p>
     </div>
     <div class="screen-flow">
-      <h3>Screen Flow</h3>
-      <p>Splash > Onboarding > Main Shell</p>
-      <p>Deck > Match > Messages</p>
-      <p>Feed > Post Detail</p>
+      <h3>Emoji-Based Icons</h3>
+      <p>Forage: letter emoji</p>
+      <p>Carton: egg emoji</p>
+      <p>Messages: speech bubble</p>
+      <p>The Yard: houses emoji</p>
+      <p>My Hutch: bunny emoji</p>
     </div>
   </div>
 </div>

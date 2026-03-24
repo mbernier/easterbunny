@@ -35,26 +35,26 @@ body {
 h1 {
   color: #BE185D;
   font-size: 26pt;
-  margin: 0 0 16pt 0;
+  margin: 0 0 14pt 0;
 }
 p {
   color: #374151;
-  font-size: 13pt;
+  font-size: 12pt;
   line-height: 1.5;
-  margin: 0 0 10pt 0;
+  margin: 0 0 8pt 0;
 }
 .gesture-table {
-  margin: 6pt 0 0 0;
+  margin: 4pt 0 0 0;
 }
 .gesture-row {
   display: flex;
-  margin: 0 0 6pt 0;
-  padding: 6pt 10pt;
+  margin: 0 0 5pt 0;
+  padding: 5pt 10pt;
   background: #FDF2F8;
   border-radius: 6pt;
 }
 .gesture-row p {
-  font-size: 12pt;
+  font-size: 11pt;
   margin: 0;
   color: #831843;
 }
@@ -62,28 +62,39 @@ p {
   width: 200pt;
   background: #FFFFFF;
   border-radius: 12pt;
-  padding: 14pt;
+  padding: 12pt;
   box-shadow: 2px 2px 12px rgba(0,0,0,0.12);
 }
 .mock-card h3 {
   color: #1F2937;
-  font-size: 14pt;
-  margin: 0 0 4pt 0;
+  font-size: 13pt;
+  margin: 0 0 2pt 0;
 }
 .mock-card p {
-  font-size: 10pt;
+  font-size: 9pt;
   color: #6B7280;
-  margin: 0 0 4pt 0;
+  margin: 0 0 3pt 0;
 }
 .mock-badge {
   background: #FEF3C7;
   border-radius: 4pt;
-  padding: 4pt 8pt;
-  margin: 6pt 0 0 0;
+  padding: 3pt 8pt;
+  margin: 4pt 0 0 0;
 }
 .mock-badge p {
-  font-size: 9pt;
+  font-size: 8pt;
   color: #92400E;
+  margin: 0;
+}
+.mock-redflag {
+  background: #FEE2E2;
+  border-radius: 4pt;
+  padding: 3pt 8pt;
+  margin: 4pt 0 0 0;
+}
+.mock-redflag p {
+  font-size: 8pt;
+  color: #991B1B;
   margin: 0;
 }
 </style>
@@ -93,34 +104,36 @@ p {
 <div class="content">
   <div class="text-col">
     <h1>Swipe Deck</h1>
-    <p>The core interaction loop. Stacked profile cards with physics-based swipe gestures powered by react-spring and use-gesture.</p>
-    <p><b>Gesture controls:</b></p>
+    <p>The core interaction loop. Stacked cards (3 visible) with physics-based swipe gestures powered by react-spring and use-gesture.</p>
+    <p><b>Swipe gestures:</b></p>
     <div class="gesture-table">
       <div class="gesture-row">
-        <p><b>Drag Right</b> -- Like (green glow, heart overlay)</p>
+        <p><b>Drag Right</b> -- "EGG IT" (like, heart overlay)</p>
       </div>
       <div class="gesture-row">
-        <p><b>Drag Left</b> -- Nope (red tint, X overlay)</p>
+        <p><b>Drag Left</b> -- "HARD BOIL" (nope, X overlay)</p>
       </div>
       <div class="gesture-row">
-        <p><b>Drag Up</b> -- Egg It! Super-like (gold sparkle)</p>
-      </div>
-      <div class="gesture-row">
-        <p><b>Tap</b> -- Expand profile detail view</p>
+        <p><b>Drag Up</b> -- "GOLDEN EGG" (super-like, guaranteed)</p>
       </div>
     </div>
-    <p>Each card shows: mascot image, name, age, distance, bio quote, neighborhood badge, and a local community alert.</p>
+    <p>Action buttons below the stack mirror the gestures. Empty state shows a basket emoji with snarky copy when all mascots are swiped.</p>
+    <p>Each card shows: emoji avatar, name, age, handle, distance, bio, neighborhood badge, local alert, and a red flag.</p>
   </div>
   <div class="card-col">
     <div class="mock-card">
-      <h3>Santa Claus, 1,754 yrs</h3>
+      <h3>Santa Claus, 1,754</h3>
+      <p>@KrisKringleIRL</p>
       <p>0.3 miles -- North Pole Heights</p>
       <p><i>"Still has some of your stuff."</i></p>
       <div class="mock-badge">
         <p>Frequent Chimney Trespasser</p>
       </div>
       <div class="mock-badge">
-        <p>Reported for excessive HO-HO-HOing after 10pm</p>
+        <p>Reported for excessive HO-HO-HOing</p>
+      </div>
+      <div class="mock-redflag">
+        <p>Red Flag: Checks his list twice</p>
       </div>
     </div>
   </div>

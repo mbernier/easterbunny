@@ -1,4 +1,4 @@
-import { Mascot } from '../types';
+import type { Mascot } from '../types';
 
 export const mascots: Mascot[] = [
   {

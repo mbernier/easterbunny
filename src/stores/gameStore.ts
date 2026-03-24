@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { SwipeAction, Match, Conversation, EggMessage } from '../types';
+import type { SwipeAction, Match, Conversation, EggMessage } from '../types';
 import { mascots } from '../data/mascots';
 
 interface GameState {

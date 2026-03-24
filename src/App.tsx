@@ -5,6 +5,8 @@ import MessageList from './components/messages/MessageList';
 import Feed from './components/neighborhood/Feed';
 import Profile from './components/profile/Profile';
 import MatchPopup from './components/modals/MatchPopup';
+import Onboarding from './components/modals/Onboarding';
+import EggConfetti from './components/effects/EggConfetti';
 
 type Tab = 'swipe' | 'matches' | 'messages' | 'hood' | 'profile';
 
@@ -16,16 +18,24 @@ export default function App() {
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   });
   const [showMatch, setShowMatch] = useState<string | null>(null);
+  const [showOnboarding, setShowOnboarding] = useState(true);
+  const [showConfetti, setShowConfetti] = useState(false);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('nestdoor-theme', theme);
   }, [theme]);
 
+  const handleMatch = (mascotId: string) => {
+    setShowMatch(mascotId);
+    setShowConfetti(true);
+    setTimeout(() => setShowConfetti(false), 3000);
+  };
+
   const tabs: { id: Tab; icon: string; label: string }[] = [
     { id: 'swipe', icon: '\u{1F48C}', label: 'Forage' },
     { id: 'matches', icon: '\u{1F95A}', label: 'Carton' },
-    { id: 'messages', icon: '\u{1F4AC}', label: 'Carton' },
+    { id: 'messages', icon: '\u{1F4AC}', label: 'Messages' },
     { id: 'hood', icon: '\u{1F3D8}\u{FE0F}', label: 'The Yard' },
     { id: 'profile', icon: '\u{1F430}', label: 'My Hutch' },
   ];
@@ -51,8 +61,8 @@ export default function App() {
       </header>
 
       <div className="app-content">
-        {activeTab === 'swipe' && <SwipeDeck onMatch={setShowMatch} />}
-        {activeTab === 'matches' && <EggCarton onSelectMatch={(id) => { setShowMatch(null); setActiveTab('messages'); }} />}
+        {activeTab === 'swipe' && <SwipeDeck onMatch={handleMatch} />}
+        {activeTab === 'matches' && <EggCarton onSelectMatch={() => { setActiveTab('messages'); }} />}
         {activeTab === 'messages' && <MessageList />}
         {activeTab === 'hood' && <Feed />}
         {activeTab === 'profile' && <Profile theme={theme} setTheme={setTheme} />}
@@ -80,6 +90,12 @@ export default function App() {
             setActiveTab('messages');
           }}
         />
+      )}
+
+      <EggConfetti active={showConfetti} />
+
+      {showOnboarding && (
+        <Onboarding onComplete={() => setShowOnboarding(false)} />
       )}
     </div>
   );

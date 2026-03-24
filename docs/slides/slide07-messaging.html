@@ -86,10 +86,10 @@ p {
 <div class="container">
   <div class="text-col">
     <h1>Egg Messages</h1>
-    <p>Messages are hidden inside decorative eggs. Tap an unread egg to trigger a crack animation that reveals the message in 3 stages.</p>
-    <p><b>Egg Composer:</b> Pick an egg color and pattern (solid, polka, stripe, zigzag, gold), write a passive-aggressive note, preview it inside the egg, then send.</p>
-    <p><b>Crack-to-Read:</b> Incoming eggs show sealed. Tap to crack open with a 600ms animation revealing the snarky message within.</p>
-    <p><b>Pre-written Responses:</b> Each mascot has 5 hand-crafted response templates that match their personality. Santa is passive-aggressive, Jack Frost replies with "...", Tom Turkey panics.</p>
+    <p>Messages arrive as sealed, colored eggs. Tap to trigger a 2-stage crack animation: 400ms shake, then 300ms scale-down reveal.</p>
+    <p><b>Composer:</b> A simple text input with "Write a passive-aggressive note..." placeholder and an egg send button. No color/pattern picker in the current build.</p>
+    <p><b>Auto-Reply:</b> Sending a message triggers an automatic mascot response from their pre-written responses[] array, delivered as a new sealed egg.</p>
+    <p><b>Thread List:</b> Mascot emoji avatar, name, unread "sealed eggs waiting" count, and preview. DeviledEgg component adds effects to trigger words.</p>
   </div>
   <div class="visual-col">
     <div class="msg-bubble-sealed">
