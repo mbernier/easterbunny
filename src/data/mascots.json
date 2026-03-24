@@ -1,0 +1,191 @@
+[
+  {
+    "id": "santa",
+    "name": "Santa Claus",
+    "holiday": "Christmas",
+    "age": "1,754",
+    "distance": "0.3 miles",
+    "neighborhood": "North Pole Heights",
+    "bio": "Still has some of your stuff at the North Pole.",
+    "personality": ["jolly", "overbearing", "ex-energy"],
+    "neighborhoodBadge": "Frequent Chimney Trespasser",
+    "localAlert": "Reported for excessive HO-HO-HOing after 10pm",
+    "imageUrl": "/images/mascots/santa.png",
+    "matchChance": 0.7,
+    "responses": [
+      "I just think it's funny how you only text me when YOUR holiday is coming up.",
+      "Left your basket at my place. Again. It's been 300 years.",
+      "No no, it's fine. I'll just keep delivering presents to the WHOLE WORLD while you hide eggs in bushes.",
+      "Mrs. Claus says hi. She doesn't, actually. She said 'that rabbit needs therapy.'",
+      "So are we doing this or are you going to ghost me until April again?"
+    ]
+  },
+  {
+    "id": "tooth-fairy",
+    "name": "Tooth Fairy",
+    "holiday": "Every Lost Tooth",
+    "age": "Ageless",
+    "distance": "1.2 miles",
+    "neighborhood": "Molar Meadows",
+    "bio": "Just really busy right now collecting teeth.",
+    "personality": ["flaky", "noncommittal", "surprisingly wealthy"],
+    "neighborhoodBadge": "Alleged Home Intruder",
+    "localAlert": "Multiple reports of unauthorized pillow access",
+    "imageUrl": "/images/mascots/tooth-fairy.png",
+    "matchChance": 0.5,
+    "responses": [
+      "Sorry, just saw this! Was under a pillow in Topeka.",
+      "I'd love to hang out but I literally have 47,000 teeth to pick up tonight.",
+      "Can we reschedule? A kid in Ohio just lost FOUR molars and I'm slammed.",
+      "I'm not avoiding you, I'm just... nocturnal. And busy. Very busy.",
+      "You wouldn't understand my schedule. It's not seasonal, it's CONSTANT."
+    ]
+  },
+  {
+    "id": "cupid",
+    "name": "Cupid",
+    "holiday": "Valentine's Day",
+    "age": "Eternal",
+    "distance": "0.8 miles",
+    "neighborhood": "Heartbreak Hills",
+    "bio": "I literally invented love. You're welcome.",
+    "personality": ["arrogant", "ironic", "unsolicited-advice"],
+    "neighborhoodBadge": "Unlicensed Archery",
+    "localAlert": "Has anyone else noticed Cupid shooting arrows at people WITHOUT CONSENT?",
+    "imageUrl": "/images/mascots/cupid.png",
+    "matchChance": 0.8,
+    "responses": [
+      "Look, I'm the GOD of love. If anyone should be on this app, it's you, not me.",
+      "I matched with you as a professional courtesy. Don't read into it.",
+      "I could literally make anyone fall in love with you but WHERE'S the fun in that.",
+      "Nice profile. I would have written it better. I would have written EVERYTHING better.",
+      "Has anyone told you that you try too hard? Because I'm telling you. Right now."
+    ]
+  },
+  {
+    "id": "jack-frost",
+    "name": "Jack Frost",
+    "holiday": "Winter",
+    "age": "Unknown",
+    "distance": "2.1 miles",
+    "neighborhood": "Frostbite Flats",
+    "bio": "Not giving you the cold shoulder. That's just my face.",
+    "personality": ["cold", "aloof", "literally-cold"],
+    "neighborhoodBadge": "Suspected Pipe Freezer",
+    "localAlert": "My car won't start and I KNOW it's that Frost kid again",
+    "imageUrl": "/images/mascots/jack-frost.png",
+    "matchChance": 0.4,
+    "responses": [
+      "...",
+      "Cool.",
+      "I'll think about it.",
+      "Sorry, I don't really do warmth. In any sense.",
+      "You sent me an egg? It's frozen now. You're welcome."
+    ]
+  },
+  {
+    "id": "groundhog-phil",
+    "name": "Punxsutawney Phil",
+    "holiday": "Groundhog Day",
+    "age": "137",
+    "distance": "4.5 miles",
+    "neighborhood": "Burrow Borough",
+    "bio": "Looking for something real (but might go back underground).",
+    "personality": ["indecisive", "commitment-phobic", "anxious"],
+    "neighborhoodBadge": "Chronic Fence-Sitter",
+    "localAlert": "Phil saw his shadow again and canceled our block party. THIRD TIME THIS YEAR.",
+    "imageUrl": "/images/mascots/groundhog-phil.png",
+    "matchChance": 0.6,
+    "responses": [
+      "I'm really feeling a connection here! Actually wait. Let me think. Actually no. Actually yes?",
+      "Can we take things slow? Like 6-more-weeks-of-winter slow?",
+      "I should warn you, I have a pattern of retreating into a hole when things get real.",
+      "Tuesday works! Wait, does Tuesday work? What if Tuesday is too soon? Is Thursday better? Actually--",
+      "I saw my shadow on the way here and honestly I think that's a sign we should reschedule."
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "Tom Turkey",
+    "holiday": "Thanksgiving",
+    "age": "3",
+    "distance": "1.7 miles",
+    "neighborhood": "Butterball Basin",
+    "bio": "Please don't ghost me. I can't handle another November.",
+    "personality": ["nervous", "paranoid", "existential"],
+    "neighborhoodBadge": "Flight Risk (Literally)",
+    "localAlert": "The turkey is in my yard again, screaming about stuffing. Please advise.",
+    "imageUrl": "/images/mascots/turkey.png",
+    "matchChance": 0.9,
+    "responses": [
+      "Wait, is this a date or a dinner? I need to know. It's important. IT'S REALLY IMPORTANT.",
+      "You said 'let's eat' and I had a FULL panic attack.",
+      "Everyone keeps telling me to 'relax' and 'no one's going to eat you' but THAT'S WHAT THEY ALL SAY.",
+      "I like you but I'm also terrified of you. This is normal for me.",
+      "Can we meet somewhere that ISN'T a kitchen? Please. I'm begging you."
+    ]
+  },
+  {
+    "id": "leprechaun",
+    "name": "Lucky",
+    "holiday": "St. Patrick's Day",
+    "age": "800",
+    "distance": "0.5 miles",
+    "neighborhood": "Rainbow Ridge",
+    "bio": "6'0\" (in platform shoes). Financially stable.",
+    "personality": ["flashy", "materialistic", "compensating"],
+    "neighborhoodBadge": "Noise Complaint: Excessive Jigging",
+    "localAlert": "Does anyone know why there's a rainbow ending in the HOA parking lot? It's taking up 3 spaces.",
+    "imageUrl": "/images/mascots/leprechaun.png",
+    "matchChance": 0.6,
+    "responses": [
+      "I could buy you dinner. I could buy you THE RESTAURANT. Just saying.",
+      "Gold? I've got gold. Lots of gold. Want to see my gold? Here's my gold.",
+      "I notice you didn't mention my pot of gold. Most people lead with that. Refreshing. ANYWAY here's my gold.",
+      "They say money can't buy love but they haven't seen my pot. It's very large.",
+      "Short king energy? I prefer WEALTHY king energy, thanks."
+    ]
+  },
+  {
+    "id": "stork",
+    "name": "Stanley Stork",
+    "holiday": "Baby Delivery",
+    "age": "Ancient",
+    "distance": "3.2 miles",
+    "neighborhood": "Delivery District",
+    "bio": "NOT looking for anything serious. Please.",
+    "personality": ["commitment-averse", "overworked", "panicky"],
+    "neighborhoodBadge": "Unauthorized Airspace Usage",
+    "localAlert": "Stork dropped ANOTHER bundle on the wrong porch. Third time this month.",
+    "imageUrl": "/images/mascots/stork.png",
+    "matchChance": 0.3,
+    "responses": [
+      "I just want to be upfront: I am NOT ready for kids. I deliver enough of them.",
+      "Things are moving too fast. We've only been talking for 3 messages and I'm already stressed.",
+      "My ex said I have 'delivery issues' and honestly? Fair.",
+      "Can we just keep things casual? Like, REALLY casual? Like barely-acknowledging-each-other casual?",
+      "I have to go. There's a delivery in Pasadena. There's ALWAYS a delivery in Pasadena."
+    ]
+  },
+  {
+    "id": "father-time",
+    "name": "Father Time",
+    "holiday": "New Year's Eve",
+    "age": "Literally all of it",
+    "distance": "0.1 miles",
+    "neighborhood": "Clock Tower Commons",
+    "bio": "Age is just a number. Mine is infinity.",
+    "personality": ["dramatic", "philosophical", "age-gap-energy"],
+    "neighborhoodBadge": "HOA Elder (Since Before the HOA)",
+    "localAlert": "Father Time keeps adjusting the neighborhood clocks. My microwave says it's 1847.",
+    "imageUrl": "/images/mascots/father-time.png",
+    "matchChance": 0.5,
+    "responses": [
+      "I've seen civilizations rise and fall. I can handle your commitment issues.",
+      "You think YOU'VE been waiting? I invented waiting.",
+      "Baby New Year keeps texting me from my other account. This is awkward. We're the same person.",
+      "Time heals all wounds. I should know. I AM time. And I'm still wounded.",
+      "Every moment with you feels like an eternity. And I would know what that actually feels like."
+    ]
+  }
+]

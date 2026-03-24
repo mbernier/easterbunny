@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background-image: url('bg-blue.png');
+  background-size: cover;
+}
+.container {
+  margin: 36pt 44pt;
+  display: flex;
+  flex-direction: row;
+  gap: 30pt;
+  width: 632pt;
+}
+.text-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.nav-col {
+  width: 240pt;
+  display: flex;
+  flex-direction: column;
+  gap: 12pt;
+  margin-top: 6pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 26pt;
+  margin: 0 0 16pt 0;
+}
+p {
+  color: #BFDBFE;
+  font-size: 13pt;
+  line-height: 1.6;
+  margin: 0 0 10pt 0;
+}
+.tab-bar {
+  display: flex;
+  gap: 4pt;
+  background: rgba(255,255,255,0.15);
+  border-radius: 10pt;
+  padding: 10pt 8pt;
+}
+.tab {
+  flex: 1;
+  background: rgba(255,255,255,0.12);
+  border-radius: 6pt;
+  padding: 8pt 4pt;
+  text-align: center;
+}
+.tab.active {
+  background: rgba(255,255,255,0.35);
+}
+.tab p {
+  font-size: 9pt;
+  color: #FFFFFF;
+  margin: 0;
+  text-align: center;
+}
+.modal-list {
+  background: rgba(255,255,255,0.12);
+  border-radius: 8pt;
+  padding: 12pt 14pt;
+}
+.modal-list h3 {
+  color: #FFFFFF;
+  font-size: 12pt;
+  margin: 0 0 6pt 0;
+}
+.modal-list p {
+  font-size: 10pt;
+  color: #93C5FD;
+  margin: 0 0 3pt 0;
+}
+.screen-flow {
+  background: rgba(255,255,255,0.12);
+  border-radius: 8pt;
+  padding: 12pt 14pt;
+}
+.screen-flow h3 {
+  color: #FFFFFF;
+  font-size: 12pt;
+  margin: 0 0 6pt 0;
+}
+.screen-flow p {
+  font-size: 10pt;
+  color: #93C5FD;
+  margin: 0 0 3pt 0;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="text-col">
+    <h1>Navigation & Screens</h1>
+    <p>Five-tab bottom navigation bar provides access to all core features. React Router v6 handles tab navigation and modal routes.</p>
+    <p><b>Splash Screen:</b> Animated cracking egg revealing the logo. Brand moment and data loader.</p>
+    <p><b>Onboarding:</b> 3 swipeable panels teaching the joke premise before entering the main app shell.</p>
+    <p>Each tab has its own screen stack. Match Detail, Chat, and Post Detail are sub-screens within their respective tabs.</p>
+  </div>
+  <div class="nav-col">
+    <div class="tab-bar">
+      <div class="tab active"><p>Swipe</p></div>
+      <div class="tab"><p>Matches</p></div>
+      <div class="tab"><p>Messages</p></div>
+      <div class="tab"><p>Hood</p></div>
+      <div class="tab"><p>Profile</p></div>
+    </div>
+    <div class="modal-list">
+      <h3>Modal Overlays</h3>
+      <p>Match popup (celebration)</p>
+      <p>Egg crack animation</p>
+      <p>Profile detail (card flip)</p>
+      <p>Compose egg</p>
+    </div>
+    <div class="screen-flow">
+      <h3>Screen Flow</h3>
+      <p>Splash > Onboarding > Main Shell</p>
+      <p>Deck > Match > Messages</p>
+      <p>Feed > Post Detail</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

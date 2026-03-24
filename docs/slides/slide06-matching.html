@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background: #FAFAF5;
+}
+.left-bar {
+  width: 8pt; height: 405pt;
+  background: #F59E0B;
+  position: absolute; left: 0; top: 0;
+}
+.content {
+  margin: 36pt 40pt 36pt 40pt;
+  display: flex;
+  flex-direction: row;
+  gap: 30pt;
+  width: 640pt;
+}
+.text-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.visual-col {
+  width: 240pt;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16pt;
+}
+h1 {
+  color: #92400E;
+  font-size: 26pt;
+  margin: 0 0 16pt 0;
+}
+p {
+  color: #374151;
+  font-size: 13pt;
+  line-height: 1.6;
+  margin: 0 0 10pt 0;
+}
+.egg-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6pt;
+  padding: 14pt;
+  background: #FEF3C7;
+  border-radius: 10pt;
+  width: 200pt;
+  justify-content: center;
+}
+.egg-slot {
+  width: 56pt;
+  height: 68pt;
+  background: #FDE68A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.egg-slot.gold {
+  background: #F59E0B;
+}
+.egg-slot.empty {
+  background: #F3E8FF;
+}
+.egg-slot p {
+  font-size: 8pt;
+  color: #92400E;
+  margin: 0;
+  text-align: center;
+}
+.caption {
+  margin: 0;
+}
+.caption p {
+  font-size: 10pt;
+  color: #92400E;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="left-bar"></div>
+<div class="content">
+  <div class="text-col">
+    <h1>Match System & Egg Carton</h1>
+    <p>When you swipe right on a mascot who also likes you, it's a match! A cracking egg animation reveals the mascot with a celebration moment.</p>
+    <p><b>Match Popup:</b> Features a cracking egg animation, mascot reveal, and "Send an Egg" call-to-action button.</p>
+    <p><b>Egg Carton Grid:</b> Your matches are displayed in a 3-column egg carton. Each egg represents one match. Tap an egg to crack it open and reveal the mascot's face.</p>
+    <p><b>"Egg It" Super-Like:</b> Swipe up to send a golden egg. Guarantees a match and sends a special golden egg message.</p>
+    <p>New matches pulse and wobble to draw attention. Golden eggs have a distinct shimmer effect.</p>
+  </div>
+  <div class="visual-col">
+    <div class="egg-grid">
+      <div class="egg-slot"><p>Santa</p></div>
+      <div class="egg-slot gold"><p>Cupid</p></div>
+      <div class="egg-slot"><p>Turkey</p></div>
+      <div class="egg-slot"><p>Lucky</p></div>
+      <div class="egg-slot"><p>Phil</p></div>
+      <div class="egg-slot empty"><p>. . .</p></div>
+    </div>
+    <div class="caption">
+      <p>Egg Carton -- matches grid (3x2 shown)</p>
+      <p>Gold = super-liked, Empty = open slot</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

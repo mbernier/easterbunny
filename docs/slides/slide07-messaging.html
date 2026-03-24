@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background-image: url('bg-pink.png');
+  background-size: cover;
+}
+.container {
+  margin: 36pt 44pt;
+  display: flex;
+  flex-direction: row;
+  gap: 30pt;
+  width: 632pt;
+}
+.text-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.visual-col {
+  width: 220pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+  margin-top: 10pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 26pt;
+  margin: 0 0 16pt 0;
+}
+p {
+  color: #FDE7F3;
+  font-size: 13pt;
+  line-height: 1.6;
+  margin: 0 0 10pt 0;
+}
+.msg-bubble-sealed {
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  width: 120pt;
+  height: 80pt;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+}
+.msg-bubble-sealed p {
+  color: #FFFFFF;
+  font-size: 10pt;
+  text-align: center;
+  margin: 0;
+}
+.msg-bubble-open {
+  background: rgba(255,255,255,0.9);
+  border-radius: 14pt 14pt 14pt 4pt;
+  padding: 12pt 16pt;
+  align-self: flex-start;
+  max-width: 180pt;
+}
+.msg-bubble-open p {
+  color: #831843;
+  font-size: 11pt;
+  margin: 0;
+}
+.msg-bubble-sent {
+  background: rgba(124,58,237,0.9);
+  border-radius: 14pt 14pt 4pt 14pt;
+  padding: 12pt 16pt;
+  align-self: flex-end;
+  max-width: 180pt;
+}
+.msg-bubble-sent p {
+  color: #FFFFFF;
+  font-size: 11pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="text-col">
+    <h1>Egg Messages</h1>
+    <p>Messages are hidden inside decorative eggs. Tap an unread egg to trigger a crack animation that reveals the message in 3 stages.</p>
+    <p><b>Egg Composer:</b> Pick an egg color and pattern (solid, polka, stripe, zigzag, gold), write a passive-aggressive note, preview it inside the egg, then send.</p>
+    <p><b>Crack-to-Read:</b> Incoming eggs show sealed. Tap to crack open with a 600ms animation revealing the snarky message within.</p>
+    <p><b>Pre-written Responses:</b> Each mascot has 5 hand-crafted response templates that match their personality. Santa is passive-aggressive, Jack Frost replies with "...", Tom Turkey panics.</p>
+  </div>
+  <div class="visual-col">
+    <div class="msg-bubble-sealed">
+      <p>Tap to crack</p>
+    </div>
+    <div class="msg-bubble-open">
+      <p><i>"Must be nice having a holiday people actually enjoy."</i></p>
+    </div>
+    <div class="msg-bubble-sent">
+      <p><i>"Left your basket at my place. Again."</i></p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

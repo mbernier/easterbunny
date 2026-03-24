@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background: #FAFAF5;
+}
+.left-bar {
+  width: 8pt; height: 405pt;
+  background: #7C3AED;
+  position: absolute; left: 0; top: 0;
+}
+.content {
+  margin: 32pt 36pt 32pt 36pt;
+  display: flex;
+  flex-direction: column;
+  width: 648pt;
+}
+h1 {
+  color: #4C1D95;
+  font-size: 26pt;
+  margin: 0 0 6pt 0;
+}
+h2 {
+  color: #7C3AED;
+  font-size: 13pt;
+  margin: 0 0 16pt 0;
+}
+.row {
+  display: flex;
+  gap: 16pt;
+  margin: 0 0 14pt 0;
+}
+.section {
+  flex: 1;
+}
+.section h3 {
+  color: #374151;
+  font-size: 13pt;
+  margin: 0 0 8pt 0;
+}
+.section p {
+  color: #6B7280;
+  font-size: 10pt;
+  line-height: 1.5;
+  margin: 0 0 4pt 0;
+}
+.color-row {
+  display: flex;
+  gap: 6pt;
+  margin: 4pt 0;
+}
+.swatch {
+  width: 36pt;
+  height: 36pt;
+  border-radius: 8pt;
+}
+.swatch.s1 { background: #F8A4C8; }
+.swatch.s2 { background: #FDE68A; }
+.swatch.s3 { background: #A8D5A2; }
+.swatch.s4 { background: #7C3AED; }
+.swatch.s5 { background: #1F2937; }
+.swatch.s6 { background: #C4B5FD; }
+.motion-table {
+  display: flex;
+  flex-direction: column;
+  gap: 3pt;
+}
+.motion-row {
+  display: flex;
+  background: #F3E8FF;
+  border-radius: 4pt;
+  padding: 4pt 8pt;
+}
+.motion-row p {
+  font-size: 9pt;
+  color: #5B21B6;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="left-bar"></div>
+<div class="content">
+  <h1>Design System</h1>
+  <h2>"Pastel Easter meets late-night dating app"</h2>
+  <div class="row">
+    <div class="section">
+      <h3>Color Palette</h3>
+      <div class="color-row">
+        <div class="swatch s1"></div>
+        <div class="swatch s2"></div>
+        <div class="swatch s3"></div>
+        <div class="swatch s4"></div>
+        <div class="swatch s5"></div>
+        <div class="swatch s6"></div>
+      </div>
+      <p>3-layer token system: semantic (theme-aware), brand (consistent), and mascot-specific accent colors.</p>
+      <p>Light mode: soft pastels, springtime. Dark mode: deep plum, muted jewel tones.</p>
+    </div>
+    <div class="section">
+      <h3>Typography</h3>
+      <p><b>Headings:</b> Nunito -- playful rounded sans-serif</p>
+      <p><b>Body:</b> Inter -- clean, readable on cards</p>
+      <p><b>Egg Messages:</b> Caveat -- hand-drawn script</p>
+      <p>4px base grid, 8px rhythm. Card radius: 16px. Tab bar: 64px.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="section">
+      <h3>Motion Tokens</h3>
+      <div class="motion-table">
+        <div class="motion-row"><p>Card Swipe: 300ms ease-out</p></div>
+        <div class="motion-row"><p>Card Enter: 400ms spring physics</p></div>
+        <div class="motion-row"><p>Egg Crack: 600ms ease-in-out, 3 stages</p></div>
+        <div class="motion-row"><p>Match Reveal: 800ms spring celebration</p></div>
+        <div class="motion-row"><p>Theme Transition: 300ms ease</p></div>
+      </div>
+    </div>
+    <div class="section">
+      <h3>Styling Approach</h3>
+      <p>CSS Modules + CSS Custom Properties for scoped, theme-aware styling with zero runtime cost.</p>
+      <p>No Tailwind -- native CSS variables power the light/dark theme toggle system directly.</p>
+      <p>Mobile-first responsive, max-width 640px app shell.</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

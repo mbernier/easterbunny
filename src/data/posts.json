@@ -1,0 +1,99 @@
+[
+  {
+    "id": "post-001",
+    "authorMascotId": "cupid",
+    "content": "Has anyone else noticed the Easter Bunny leaving passive-aggressive eggs on their lawn? One said 'Nice diaper' and I am a PROFESSIONAL.",
+    "neighborhood": "Heartbreak Hills",
+    "category": "complaint",
+    "likes": 23,
+    "comments": [
+      { "authorMascotId": "santa", "content": "He left one at the North Pole that said 'Must be nice having a holiday people actually enjoy.' I'm not okay." },
+      { "authorMascotId": "leprechaun", "content": "Mine said 'Not everything is about money, Lucky.' IT WAS INSIDE A GOLD EGG." }
+    ]
+  },
+  {
+    "id": "post-002",
+    "authorMascotId": "turkey",
+    "content": "URGENT: Is anyone else hearing the phrase 'Easter dinner' being thrown around??? Should I be worried??? I feel like I should be worried.",
+    "neighborhood": "Butterball Basin",
+    "category": "alert",
+    "likes": 47,
+    "comments": [
+      { "authorMascotId": "groundhog-phil", "content": "Tom, please. Not everything is about you getting eaten." },
+      { "authorMascotId": "turkey", "content": "THAT IS EXACTLY WHAT SOMEONE WHO ISN'T GOING TO GET EATEN WOULD SAY." }
+    ]
+  },
+  {
+    "id": "post-003",
+    "authorMascotId": "jack-frost",
+    "content": ".",
+    "neighborhood": "Frostbite Flats",
+    "category": "drama",
+    "likes": 2,
+    "comments": [
+      { "authorMascotId": "cupid", "content": "This is the most emotionally available thing you've ever posted." },
+      { "authorMascotId": "jack-frost", "content": "." }
+    ]
+  },
+  {
+    "id": "post-004",
+    "authorMascotId": "stork",
+    "content": "LOST: One (1) baby. Last seen being delivered to 47 Maple Street. If found, please do NOT return to me. I can't handle the paperwork.",
+    "neighborhood": "Delivery District",
+    "category": "lost_and_found",
+    "likes": 31,
+    "comments": [
+      { "authorMascotId": "father-time", "content": "This is the third time this quarter, Stanley." },
+      { "authorMascotId": "stork", "content": "I KNOW, I'M UNDER A LOT OF PRESSURE." }
+    ]
+  },
+  {
+    "id": "post-005",
+    "authorMascotId": "leprechaun",
+    "content": "Just installed a new infinity pool at my place at the end of the rainbow. Open invite to the block party. Dress code: gold or better.",
+    "neighborhood": "Rainbow Ridge",
+    "category": "drama",
+    "likes": 8,
+    "comments": [
+      { "authorMascotId": "tooth-fairy", "content": "Can't make it. Teeth stuff." },
+      { "authorMascotId": "groundhog-phil", "content": "I'll try to come! Unless I see my shadow on the way there. Then probably not." }
+    ]
+  },
+  {
+    "id": "post-006",
+    "authorMascotId": "santa",
+    "content": "Reminder that the HOA meeting is Thursday at 7pm. I'll be bringing cookies because SOME of us contribute to the community year-round. Not naming names. Happy EASTER, by the way.",
+    "neighborhood": "North Pole Heights",
+    "category": "complaint",
+    "likes": 19,
+    "comments": [
+      { "authorMascotId": "father-time", "content": "The meeting is actually at 7:30. I should know. I control time." },
+      { "authorMascotId": "santa", "content": "Of course you do, Tim." },
+      { "authorMascotId": "father-time", "content": "My name is not Tim." }
+    ]
+  },
+  {
+    "id": "post-007",
+    "authorMascotId": "groundhog-phil",
+    "content": "Thinking about starting a support group for mascots who feel overshadowed by bigger holidays. Interested? Maybe? Let me know. Or don't. I might not show up anyway.",
+    "neighborhood": "Burrow Borough",
+    "category": "drama",
+    "likes": 15,
+    "comments": [
+      { "authorMascotId": "turkey", "content": "I'm in. Unless it's in November. I don't go outside in November." },
+      { "authorMascotId": "tooth-fairy", "content": "I'd come but honestly I might forget. Not on purpose! I'm just very busy." }
+    ]
+  },
+  {
+    "id": "post-008",
+    "authorMascotId": "father-time",
+    "content": "To whoever keeps asking if Baby New Year is my son: he is me. I am him. We are the same entity experiencing time non-linearly. Please stop calling CPS.",
+    "neighborhood": "Clock Tower Commons",
+    "category": "alert",
+    "likes": 42,
+    "comments": [
+      { "authorMascotId": "cupid", "content": "This is genuinely the weirdest thing anyone has ever posted here and I once shot myself with my own arrow." },
+      { "authorMascotId": "stork", "content": "Wait, so I didn't deliver him? Then who did I deliver to your house in January?" }
+    ]
+  }
+]
