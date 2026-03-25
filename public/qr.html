@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestDoor QR Code</title>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #1a1225;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      color: #f0e8f8;
+    }
+    h1 {
+      font-size: 48px;
+      background: linear-gradient(135deg, #7c5cbf, #f8a4c8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .tagline {
+      font-size: 18px;
+      color: #b8a8c8;
+      margin-bottom: 40px;
+    }
+    .qr-container {
+      background: #fff;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 20px 60px rgba(124, 92, 191, 0.3);
+    }
+    .qr-container img {
+      display: block;
+      width: 300px;
+      height: 300px;
+    }
+    .url {
+      margin-top: 32px;
+      font-size: 16px;
+      color: #7c5cbf;
+      letter-spacing: 0.5px;
+    }
+    .emoji-row {
+      margin-top: 24px;
+      font-size: 36px;
+      letter-spacing: 8px;
+    }
+    .slides-section {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .slides-label {
+      font-size: 14px;
+      color: #7c5cbf;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .qr-small {
+      padding: 16px;
+      border-radius: 16px;
+    }
+    .qr-small img {
+      width: 150px !important;
+      height: 150px !important;
+    }
+  </style>
+</head>
+<body>
+  <h1>NestDoor</h1>
+  <div class="tagline">Find your basket case.</div>
+  <div class="qr-container" id="qr"></div>
+  <div class="url">easterbunny-three.vercel.app</div>
+  <div class="emoji-row">&#x1F430; &#x1F95A; &#x1F385; &#x1F9DA; &#x1F47C; &#x2744;&#xFE0F; &#x1F983; &#x1F340; &#x23F3;</div>
+
+  <div class="slides-section">
+    <div class="slides-label">Slides</div>
+    <div class="qr-container qr-small" id="qr-slides"></div>
+  </div>
+
+  <script>
+    var qr1 = qrcode(0, 'M');
+    qr1.addData('https://easterbunny-three.vercel.app');
+    qr1.make();
+    document.getElementById('qr').innerHTML = qr1.createImgTag(10, 0);
+
+    var qr2 = qrcode(0, 'L');
+    qr2.addData('https://docs.google.com/presentation/d/1uEOHTZS8txZvzhZXTdHYlQqkGGe1dxlx/edit?slide=id.p1');
+    qr2.make();
+    document.getElementById('qr-slides').innerHTML = qr2.createImgTag(4, 0);
+  </script>
+</body>
+</html>
